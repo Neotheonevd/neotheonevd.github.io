@@ -1,31 +1,24 @@
 # Sichen Shao · 邵嗣琛
 
-A personal academic homepage with a site-wide starry-night and neon-city background.
+Bilingual academic homepage with paper-like surfaces, green accents, concise research summaries and original paper figures.
 
 Live site: https://neotheonevd.github.io/
 
-## Content
+- `index.html`: English homepage.
+- `zh/index.html`: Chinese homepage.
+- `styles.css`: responsive desktop and mobile layouts.
+- `site.js`: language switching with section preservation, active navigation and footer year.
+- `assets/chart-overview.png`: cropped from the owner's CHART manuscript, Figure 1.
+- `assets/jesd-overview.png`: cropped from the owner's JESD-ReID manuscript, Figure 2.
+- `assets/research-loop.svg`: decorative research-process illustration, not an experimental result.
 
-- `index.html`: English edition.
-- `zh/index.html`: Chinese edition.
-- `styles.css`: desktop and mobile layouts, colors, and typography.
-- `site.js`: active section navigation and footer year.
-- `assets/`: original site background artwork and a small vector star icon.
+Existing city artwork is retained in assets. Native HTML disclosure controls reveal contributions and results without requiring JavaScript. Figure links open the full-size images. No dependencies, build step, analytics or external scripts. Full CVs and unpublished paper PDFs are not hosted here.
 
-The top-right language selector switches between independent pages.
-The illustration is a background, not a portrait or hero banner.
-The personal introductions state the owner's university, degree subject, previous research, and current interests in each page's language.
-Edit the paragraphs inside `.about-copy` in each HTML page; the HTML comments mark other optional descriptions.
-
-This is a static website with no build step, tracking, or third-party JavaScript.
-GitHub Pages serves the `main` branch at its root; `.nojekyll` keeps the files unchanged.
-
-## Local preview
+## Preview
 
 ```sh
-python -m http.server 8765
+python -m http.server 8765 --bind 127.0.0.1
 ```
 
-Open http://localhost:8765/ in a browser.
-
-Current background: `assets/rain-city-david-lucy-v3.png` — a restrained, starless rainy city with exactly two advertising screens, one for David and one for Lucy.
+Open http://127.0.0.1:8765/ or http://127.0.0.1:8765/zh/.
+GitHub Pages serves main at the repository root; .nojekyll keeps the files unchanged.
