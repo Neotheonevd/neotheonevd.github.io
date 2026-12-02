@@ -14,7 +14,7 @@ Live site: https://neotheonevd.github.io/
 - `assets/jesd-overview.png`: JESD-ReID manuscript, Figure 2.
 - `assets/world-model-overview.png`: motivation figure from the owner's continual-world-model-recovery repository.
 
-Only CHART and JESD-ReID are displayed in the research section. Full CVs and unpublished paper PDFs are not hosted. Existing artwork is retained as unused assets. No build step, analytics or external scripts.
+Only CHART and JESD-ReID are displayed in the research section. Their latest author-supplied manuscript PDFs are hosted directly in `papers/`, independently of arXiv, with links to their public code repositories. Full CVs are not hosted. Existing artwork is retained as unused assets. No build step, analytics or external scripts.
 
 ## Credits and licenses
 
@@ -28,3 +28,10 @@ python -m http.server 8765 --bind 127.0.0.1
 
 Open http://127.0.0.1:8765/ or http://127.0.0.1:8765/zh/.
 GitHub Pages serves main at the repository root; .nojekyll keeps the static files unchanged.
+
+## Papers and code
+
+| Paper | PDF | Code |
+| --- | --- | --- |
+| CHART | [PDF](https://neotheonevd.github.io/papers/CHART.pdf) | [Code](https://github.com/Neotheonevd/CHART-agent) |
+| JESD-ReID | [PDF](https://neotheonevd.github.io/papers/JESD-ReID.pdf) | [Code](https://github.com/Neotheonevd/JESD-ReID) |
